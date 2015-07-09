@@ -4,8 +4,10 @@ Also **apt-get install gawk**
 
 Use stable instead of trunk
 
+```
 cd openwrt
-**./scripts/feeds update -a**, 
-**./scripts/feeds install -a**
+./scripts/feeds update -a 
+./scripts/feeds install -a
 
-**make -j4** (make -j24 is throwing error)
+make -j3
+```
