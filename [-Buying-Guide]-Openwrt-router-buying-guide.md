@@ -1,0 +1,1 @@
+http://zo0ok.com/techfindings/archives/1663
