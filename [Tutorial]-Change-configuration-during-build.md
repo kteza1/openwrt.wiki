@@ -8,7 +8,10 @@ Create a directory called **files** in build root. copy build_dir/target../etc/c
 
 ```
 cp build_dir/target.../etc/config/network files/etc/config
+
 #edit now
+
 make
+
 #check 'network' file in build_dir now
 ```
