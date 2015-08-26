@@ -15,13 +15,15 @@ Feeds may reside on a remote server, in a version control system, on the local f
 #######example from feeds.conf.default
 ```
 * src-svn packages svn://svn.openwrt.org/openwrt/branches/packages_12.09 --> feed named `packages`
-* src-svn xwrt http://x-wrt.googlecode.com/svn/trunk/package --> feed named `xwrt`. `update` command downloads the feed using svn
+* src-svn xwrt http://x-wrt.googlecode.com/svn/trunk/package --> feed named `xwrt`. `update` command downloads the feed using svn and places in `feeds` directory.
 
-* src-link ugw_sdk ../../../ugw_sdk   --> `update` command creates a symlink to the source path (IN UGW, ONE '..' EXTRA FOR RELATIVE PATH. IS SOME SORT OF CD HAPPENING INSIDE SCRIPT? CHECK WHEN YOU CREATE ANY CUSTOM FEED)
+* src-link ravi_sdk ../../../ravi_sdk   --> `update` command creates feed called 'ravi_sdk' which is a symlink to the source path (../../../ravi_sdk)
 
 Read `update` section and check `feeds` directory. Compare feeds you got using src-link, src-git
 ```
 
+- [ ] Feed is a collection of packages. 
+- [ ] Every package contains a `feed makefile` which tells how to compile sources. Sources might be directly present in packages, or extracted from tar, or downloaded from internet.
 ___
 
 ```
