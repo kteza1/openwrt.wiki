@@ -55,8 +55,8 @@ Installs package present in the feeds and also dependent packages.
 #######OBSERVATION 1: 
 
 There is 2 level symlink involved in case of local `src-link`ed feeds. 
-- [ ] FEED symlink from `./feeds/$feed_name` to `path/to/actual/feed`. 
-- [ ] PACKAGES symlink `from packages/feeds/$feed_name/$package_name` to `feeds/$feed_name/$package_name`
+- [ ] FEED symlink from `./feeds/$feed_name` to `path/to/actual/feed`. [Created during `update`]
+- [ ] PACKAGES symlink `from packages/feeds/$feed_name/$package_name` to `feeds/$feed_name/$package_name` [When is this created? During `install` or during enabling in `make menuconfig`? Maybe during `install`. Full make might not compile everything in packages. Only `y` packages in `.config`]
 
 Downloaded feeds (E.g. src-git) are directly in `feeds` folder
 
