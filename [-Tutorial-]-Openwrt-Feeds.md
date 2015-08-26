@@ -17,7 +17,7 @@ Feeds may reside on a remote server, in a version control system, on the local f
 * src-svn packages svn://svn.openwrt.org/openwrt/branches/packages_12.09 --> feed named `packages`
 * src-svn xwrt http://x-wrt.googlecode.com/svn/trunk/package --> feed named `xwrt`. `update` command downloads the feed using svn and places in `feeds` directory.
 
-* src-link ravi_sdk ../../../ravi_sdk   --> `update` command creates feed called 'ravi_sdk' which is a symlink to the source path (../../../ravi_sdk)
+* src-link ravi_sdk ../../../ravi_sdk   --> `update` command creates feed called 'ravi_sdk' which is a symlink to path (../../../ravi_sdk)
 
 Read `update` section and check `feeds` directory. Compare feeds you got using src-link, src-git
 ```
