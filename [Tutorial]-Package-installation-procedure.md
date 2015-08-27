@@ -14,7 +14,8 @@ Accumulates packages to be considered for installation. This is actually a symli
 
 ---
 
-Q. Will build system recompile compiled packages?
+**Q. Will build system recompile compiled packages?** 
+
 Ans.For enabled packages, compile section of the feed make file will always be hit(`make[n] path/to/package/compile`). But before actually compiling the sources, build system will check. It will use .prepared, .built, .configured files to take decision. Also `make` won't compile `unchanged compiled` files.
 
 Package will be recompiled if you remove it from build directory.
