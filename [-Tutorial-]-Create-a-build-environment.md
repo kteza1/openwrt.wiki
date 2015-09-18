@@ -46,7 +46,7 @@ make -j3
 
 ##### TROUBLE SHOOTING
 
-* Try installing the packages as well
+* Try installing these packages as well
 
 ```
 coreutils e2fsprogs ossp-uuid asciidoc binutils
