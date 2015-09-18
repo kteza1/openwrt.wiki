@@ -14,7 +14,7 @@ brew install coreutils findutils gawk gnu-getopt gnu-tar grep wget gtar
 ```
 brew ln gnu-getopt --force
 ```
-* To get rid of "date illegal option" you can add to your .bash_profile:
+* To get rid of `date illegal option` you can add to your .bash_profile:
 ```
 PATH="/usr/local/opt/coreutils/libexec/gnubin:$PATH"
 ```
