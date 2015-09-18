@@ -4,7 +4,7 @@ http://wiki.openwrt.org/doc/howto/buildroot.exigence#downloading_sources
 
 ### Installing in MAC OSX
 
-* Install xcode and command line tools.
+* Install `xcode` and `command line tools`.
 
 * Install additional formulae:
 ```
