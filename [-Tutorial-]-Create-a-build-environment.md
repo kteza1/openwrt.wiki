@@ -41,8 +41,8 @@ cd openwrt
 ```
 make -j3
 ```
-
-
+ 
+ 
 ##### TROUBLE SHOOTING
 
 * Try installing the packages as well
@@ -52,7 +52,7 @@ coreutils e2fsprogs ossp-uuid asciidoc binutils
 bzip2 fastjar flex getopt gtk2 intltool jikes hs-zlib openssl p5-extutils-makemaker python26
 subversion rsync ruby sdcc unzip gettext libxslt bison gawk autoconf wget gmake ncurses findutils
 ```
-
+ 
 ##### REFERENCES
 
 http://wiki.openwrt.org/doc/howto/buildroot.exigence#downloading_sources
