@@ -43,6 +43,7 @@ make -j3
 ```
  
  
+
 ##### TROUBLE SHOOTING
 
 * Try installing the packages as well
@@ -53,6 +54,7 @@ bzip2 fastjar flex getopt gtk2 intltool jikes hs-zlib openssl p5-extutils-makema
 subversion rsync ruby sdcc unzip gettext libxslt bison gawk autoconf wget gmake ncurses findutils
 ```
  
+
 ##### REFERENCES
 
 http://wiki.openwrt.org/doc/howto/buildroot.exigence#downloading_sources
